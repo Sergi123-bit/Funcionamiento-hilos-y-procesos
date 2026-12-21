@@ -1,0 +1,15 @@
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\bin\Debug\net9.0\Ej6.exe
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\bin\Debug\net9.0\Ej6.deps.json
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\bin\Debug\net9.0\Ej6.runtimeconfig.json
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\bin\Debug\net9.0\Ej6.dll
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\bin\Debug\net9.0\Ej6.pdb
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.AssemblyInfoInputs.cache
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.AssemblyInfo.cs
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.csproj.CoreCompileInputs.cache
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.sourcelink.json
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.dll
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\refint\Ej6.dll
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.pdb
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\Ej6.genruntimeconfig.cache
+C:\Trabajos-2026-2027\Funcionamiento-hilos-y-procesos\Ej6\obj\Debug\net9.0\ref\Ej6.dll
